@@ -1,5 +1,6 @@
 @import url(radio.css);
 @import url(color.css);
+@import url(theme-selector.css);
 
 input, textarea {
   appearance: none;

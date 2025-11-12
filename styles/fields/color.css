@@ -1,9 +1,9 @@
 fieldset:nth-child(2) label {
-  margin-bottom: 0;
   font-weight: 500;
+  margin-top: 20px;
 }
 
-.color-wrapper {
+.color-radio {
   display: flex;
   align-items: center;
   gap: .75rem;

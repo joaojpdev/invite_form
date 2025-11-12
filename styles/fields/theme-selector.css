@@ -1,0 +1,46 @@
+.theme-collection {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 8px;
+}
+
+figure {
+  background-color: var(--shape-button);
+  border-radius: 8px;
+  overflow: hidden;
+  padding: 4px;
+
+  width: fit-content;
+  text-align: center;
+
+  position: relative;
+
+  & img {
+    border-radius: 4px;
+  }
+
+  & input,
+  & input:focus,
+  & input:hover {
+    all: unset;
+    position: absolute;
+    inset: 0;
+
+    cursor: pointer;
+  }
+
+  & figcaption {
+    font: var(--body-sm);
+    padding: 8px 4px;
+  }
+
+  &:hover,
+  &:focus {
+    outline: 1px solid var(--brand-light);
+  }
+
+  &:has(:checked) {
+    outline: 1px solid var(--brand-light);
+  }
+}

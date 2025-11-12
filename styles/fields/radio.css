@@ -12,9 +12,9 @@
   gap: 8px;
   background-color: var(--input-base);
   border: 2px solid var(--input-base);
+  width: 100%;
 
   padding: 12px 18px;
-  width: 100%;
   position: relative;
 
   & input,
