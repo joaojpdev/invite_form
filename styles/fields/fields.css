@@ -1,0 +1,30 @@
+input, textarea {
+  appearance: none;
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid var(--input-stroke);
+  background-color: var(--input-base);
+  color: var(--input-placeholder);
+
+  padding: .81rem 1rem;
+
+  font: var(--body-sm);
+  font-size: 1rem;
+}
+
+label {
+  font: var(--body-sm);
+  color: var(--text-body);
+  display: block;
+  margin-bottom: .75rem;
+}
+
+.col-2 {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+
+  & > div {
+    flex: auto
+  }
+}

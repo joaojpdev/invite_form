@@ -1,0 +1,27 @@
+@import url(fields/fields.css);
+
+form {
+  margin-top: 2.5rem;
+}
+
+fieldset {
+  border: none;
+
+  display: grid;
+  gap: 1rem;
+}
+
+legend {
+  font: var(--heading);
+  color: var(--text-heading);
+  margin-bottom: 1.5rem;
+
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+
+  & svg {
+    width: 24px;
+    height: 24px;
+  }
+}

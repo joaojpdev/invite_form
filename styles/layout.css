@@ -1,0 +1,61 @@
+#app {
+  display: grid;
+  grid-template-columns: 31.25% 68.75%;
+
+  height: 100vh;
+  overflow: hidden;
+
+  background-color: var(--shape-background);
+}
+
+aside {
+  padding: 1.25rem;
+
+  & .aside-container {
+    border-radius: 12px;
+    position: relative;
+
+    & .text {
+      padding: 2rem;
+      position: absolute;
+
+      & img {
+        width: 45.85px;
+        height: 48px;
+        margin-bottom: 1rem;
+      }
+
+      & h1 {
+        font: var(--text-logo);
+        color: var(--pink);
+      }
+
+      & h3 {
+        font: var(--body-sm);
+        font-size: 1rem;
+        color: var(--text-heading);
+      }
+
+      & img {
+        border-radius: 12px;
+      }
+    }
+  }
+}
+
+main {
+  overflow: auto;
+  padding: 5rem 8.125rem;
+  background-color: var(--shape-body);
+
+
+  & .main-container {
+    max-width: 560px;
+  }
+
+  h2 {
+    font-family: var(--font-header);
+    font-size: 1.75rem;
+    color: var(--text-heading);
+  }
+}
