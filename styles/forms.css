@@ -18,10 +18,14 @@ legend {
 
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: .75rem;
 
   & svg {
     width: 24px;
     height: 24px;
   }
+}
+
+fieldset + fieldset {
+  margin-top: 48px;
 }
