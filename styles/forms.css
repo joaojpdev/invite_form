@@ -1,4 +1,4 @@
-@import url(fields/fields.css);
+@import url(fields/inputs.css);
 
 form {
   margin-top: 2.5rem;
@@ -29,3 +29,4 @@ legend {
 fieldset + fieldset {
   margin-top: 48px;
 }
+

@@ -1,0 +1,44 @@
+.checkbox-wrapper {
+  position: relative;
+
+  label {
+    margin: 0;
+  }
+
+  & input[type="checkbox"] {
+    all: unset;
+    position: absolute;
+    inset: 0;
+  }
+
+  .light-theme,
+  .dark-theme {
+    display: flex;
+    align-items: center;
+    gap:12px;
+  }
+
+  &:not(:checked) {
+    .light-theme {
+      display: none;
+    }
+  }
+
+  &:has(:checked) {
+    background-repeat: no-repeat;
+    flex: 0 0 64px;
+    height: 32px;
+
+    .dark-theme {
+      display: none;
+    }
+
+    .light-theme {
+      display: flex;
+    }
+  }
+
+   &:hover {
+    cursor: pointer;
+  }
+}
