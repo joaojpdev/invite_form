@@ -14,6 +14,8 @@ aside {
   & .aside-container {
     border-radius: 12px;
     position: relative;
+    overflow: hidden;
+
 
     & .text {
       padding: 2rem;
@@ -46,6 +48,8 @@ aside {
 main {
   overflow: auto;
   padding: 5rem 8.125rem;
+  margin: 1.25rem;
+  border-radius: 12px;
   background-color: var(--shape-body);
 
 

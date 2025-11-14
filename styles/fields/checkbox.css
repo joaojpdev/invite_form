@@ -42,3 +42,48 @@
     cursor: pointer;
   }
 }
+
+.terms {
+  margin-top: 48px;
+  
+  border-top: 1px solid var(--input-stroke);
+  
+  padding-top: 40px;
+
+}
+
+.terms-wrapper {
+
+  display: flex;
+  gap: .75rem;
+  align-items: flex-start;
+
+  & strong {
+    font-weight: 500;
+    color: var(--brand-light);
+  }
+
+  position: relative;
+  & [type="checkbox"] {
+    position: absolute;
+    all: unset;
+    inset: 0;
+  }
+
+  .checkbox-image {
+    flex: 0 0 1.25rem;
+    height: 1.25rem;
+    background-image: url(../../assets/icons/checkbox-default.svg);
+    border-radius: 4px;
+  }
+
+  &:hover, &:focus-within {
+    .checkbox-image {
+      outline: 1px solid var(--brand-light);
+    }
+  }
+
+  &:has(:checked) .checkbox-image {
+    background-image: url(../../assets/icons/checkbox-checked.svg)
+  }
+}

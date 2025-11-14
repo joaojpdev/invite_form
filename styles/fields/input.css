@@ -41,6 +41,7 @@ input[type="date"]::-webkit-calendar-picker-indicator {
 
   & > div {
     flex: auto;
+    max-width: 272px;
   }
 }
 
@@ -53,4 +54,26 @@ textarea {
   display: flex;
   align-items: center;
   justify-content: space-between;
+}
+
+input {
+  &:invalid {
+    border: 1px solid var(--danger-feedback);
+  }
+
+  &[required] + .error {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+
+    font: var(--body-sm);
+    color: var(--danger-feedback);
+    font-size: .75rem;
+
+    margin-top: .5rem;
+  }
+
+  &:valid + .error {
+    display: none;
+  }
 }
