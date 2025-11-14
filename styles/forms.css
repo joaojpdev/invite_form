@@ -30,3 +30,27 @@ fieldset + fieldset {
   margin-top: 48px;
 }
 
+button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  background-color: var(--brand-dark);
+  padding: 14px 20px;
+  border: none;
+  border-radius: 8px;
+  margin-left: auto;
+  margin-top: 48px;
+
+  & p {
+    font: var(--body-sm);
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--text-heading);
+  }
+
+  &:hover {
+    background-color: var(--brand-light);
+    cursor: pointer;
+  }
+}
